@@ -1,60 +1,77 @@
-
 import { useTranslations } from "next-intl";
+import { GitFork, Mail } from "lucide-react";
 
-import { Link } from "@/i18n/navigation";
 import { siteConfig } from "@/config/site";
 
+import { Container } from "@/components/shared/container";
+import { SectionHeading } from "@/components/shared/section-heading";
+import { LanguageSwitcher } from "@/components/shared/language-switcher";
 import { ThemeSwitcher } from "@/components/shared/theme-switcher";
 
-export default function HomePage() {
+import { Badge } from "@/components/ui/badge";
+import { buttonStyles } from "@/components/ui/button";
+import { Separator } from "@/components/ui/separator";
+
+export default function Home() {
   const t = useTranslations("Home");
-  const language = useTranslations("Language");
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center px-6 py-16 text-center">
-      <div className="w-full max-w-3xl space-y-8">
-        <div className="space-y-3">
-          <p className="text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400">
+    <main className="flex flex-1 items-center py-16">
+      <Container size="narrow">
+        <div className="flex flex-col items-center gap-8 text-center">
+
+          <Badge variant="primary">
             {t("degree")}
+          </Badge>
+
+          <SectionHeading
+            as="h1"
+            title="Ramón Torres Barajas"
+            description={t("description")}
+            align="center"
+          />
+
+          <p className="text-xl font-medium text-primary">
+            {t("headline")}
           </p>
 
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-            {siteConfig.name}
-          </h1>
-
-          <h2 className="text-2xl font-medium">
-            {t("headline")}
-          </h2>
-
-          <p className="text-slate-600 dark:text-slate-400">
+          <p className="text-sm text-muted-foreground">
             {t("interests")}
           </p>
+
+          <div className="flex flex-wrap justify-center gap-3">
+            <a
+              href={siteConfig.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={buttonStyles({
+                variant: "primary",
+              })}
+            >
+              <GitFork />
+              GitHub
+            </a>
+
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className={buttonStyles({
+                variant: "outline",
+              })}
+            >
+              <Mail />
+              Email
+            </a>
+          </div>
+
+          <Separator className="max-w-xs" />
+
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <LanguageSwitcher />
+            <ThemeSwitcher />
+          </div>
+
         </div>
-
-        <p className="mx-auto max-w-xl text-base leading-relaxed">
-          {t("description")}
-        </p>
-
-        <div className="flex justify-center gap-4">
-          <Link
-            href="/"
-            locale="en"
-            className="rounded-lg border border-slate-300 px-5 py-2 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-          >
-            {language("english")}
-          </Link>
-
-          <Link
-            href="/"
-            locale="es"
-            className="rounded-lg border border-slate-300 px-5 py-2 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-          >
-            {language("spanish")}
-          </Link>
-        </div>
-
-        <ThemeSwitcher />
-      </div>
+      </Container>
     </main>
   );
 }
