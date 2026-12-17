@@ -1,0 +1,53 @@
+
+{
+  "Metadata": {
+    "title": "Ramón Torres Barajas | Full Stack Developer",
+    "description": "Computer Systems Engineering graduate and Full Stack Developer with interests in Software Architecture, DevOps and Cloud Management."
+  },
+
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+
+  "Common": {
+    "viewProject": "View project",
+    "viewAllProjects": "View all projects",
+    "downloadCV": "Download CV",
+    "contactMe": "Contact me",
+    "learnMore": "Learn more",
+    "backToHome": "Back to home",
+    "professionalPortfolio": "Professional Portfolio"
+  },
+
+  "Language": {
+    "english": "English",
+    "spanish": "Spanish",
+    "changeLanguage": "Change language"
+  },
+
+  "Theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "changeTheme": "Change theme"
+  },
+
+  "Home": {
+    "degree": "Computer Systems Engineering Graduate",
+    "headline": "Full Stack Developer",
+    "description": "Building scalable, maintainable and meaningful software solutions.",
+    "interests": "Software Architecture · DevOps · Cloud Management",
+    "exploreProjects": "Explore my work"
+  },
+
+  "Footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js and TypeScript."
+  }
+}

@@ -1,0 +1,53 @@
+
+{
+  "Metadata": {
+    "title": "Ramón Torres Barajas | Desarrollador Full Stack",
+    "description": "Egresado de Ingeniería en Sistemas Computacionales y desarrollador Full Stack con interés en Arquitectura de Software, DevOps y Gestión de Infraestructura en la Nube."
+  },
+
+  "Navigation": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "certifications": "Certificaciones",
+    "blog": "Blog",
+    "contact": "Contacto"
+  },
+
+  "Common": {
+    "viewProject": "Ver proyecto",
+    "viewAllProjects": "Ver todos los proyectos",
+    "downloadCV": "Descargar CV",
+    "contactMe": "Contáctame",
+    "learnMore": "Conocer más",
+    "backToHome": "Volver al inicio",
+    "professionalPortfolio": "Portafolio profesional"
+  },
+
+  "Language": {
+    "english": "Inglés",
+    "spanish": "Español",
+    "changeLanguage": "Cambiar idioma"
+  },
+
+  "Theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema",
+    "changeTheme": "Cambiar tema"
+  },
+
+  "Home": {
+    "degree": "Egresado de Ingeniería en Sistemas Computacionales",
+    "headline": "Desarrollador Full Stack",
+    "description": "Desarrollando soluciones de software escalables, mantenibles y con propósito.",
+    "interests": "Arquitectura de Software · DevOps · Gestión de Infraestructura en la Nube",
+    "exploreProjects": "Explorar mis proyectos"
+  },
+
+  "Footer": {
+    "rights": "Todos los derechos reservados.",
+    "builtWith": "Desarrollado con Next.js y TypeScript."
+  }
+}

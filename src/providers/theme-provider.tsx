@@ -1,0 +1,33 @@
+
+"use client";
+
+import {
+  ThemeProvider as NextThemesProvider,
+} from "next-themes";
+
+import type { ReactNode } from "react";
+
+type ThemeProviderProps = {
+  children: ReactNode;
+};
+
+export function ThemeProvider({
+  children,
+}: ThemeProviderProps) {
+  return (
+    <NextThemesProvider
+      attribute="class"
+      defaultTheme="system"
+      enableSystem
+      disableTransitionOnChange
+      storageKey="personal-website-theme"
+      scriptProps={
+        typeof window === "undefined"
+          ? undefined
+          : { type: "application/json" }
+      }
+    >
+      {children}
+    </NextThemesProvider>
+  );
+}
