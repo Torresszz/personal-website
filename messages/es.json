@@ -184,5 +184,13 @@
     "professional": "Profesional",
     "viewEvidence": "Ver evidencia",
     "viewEvidenceLabel": "Ver evidencia de {title}"
+  },
+  "Blog": {
+    "title": "Blog técnico",
+    "description": "Artículos, experiencias técnicas y aprendizajes obtenidos mediante proyectos de desarrollo de software.",
+    "readArticle": "Leer artículo",
+    "readArticleLabel": "Leer artículo: {title}",
+    "backToBlog": "Volver al blog",
+    "noArticles": "Todavía no se han publicado artículos."
   }
 }
