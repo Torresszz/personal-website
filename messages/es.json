@@ -8,7 +8,7 @@
     "about": "Sobre mí",
     "experience": "Experiencia",
     "projects": "Proyectos",
-    "certifications": "Certificaciones",
+    "certifications": "Reconocimientos",
     "blog": "Blog",
     "contact": "Contacto",
     "openMenu": "Abrir menú de navegación",
@@ -163,5 +163,16 @@
     "interestsDescription": "Amplío continuamente mis conocimientos en arquitectura de software, infraestructura y prácticas modernas de desarrollo, con el objetivo de contribuir a sistemas de software confiables y mantenibles.",
     "viewProjects": "Explorar mis proyectos",
     "viewExperience": "Ver mi experiencia"
+  },
+  "Credentials": {
+    "title": "Certificaciones y reconocimientos",
+    "description": "Logros documentados, reconocimientos académicos y credenciales profesionales que respaldan mi formación y participación en proyectos de software.",
+    "certifications": "Certificaciones profesionales",
+    "recognitions": "Reconocimientos académicos e institucionales",
+    "academic": "Académico",
+    "institutional": "Institucional",
+    "professional": "Profesional",
+    "viewEvidence": "Ver evidencia",
+    "viewEvidenceLabel": "Ver evidencia de {title}"
   }
 }
