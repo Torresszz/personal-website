@@ -218,5 +218,8 @@
       "title": "Contacto",
       "description": "Contacta a Ramón Torres Barajas para oportunidades profesionales, proyectos de desarrollo de software y colaboraciones tecnológicas."
     }
+  },
+  "Accessibility": {
+    "skipToContent": "Saltar al contenido principal"
   }
 }

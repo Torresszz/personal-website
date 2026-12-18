@@ -99,6 +99,11 @@ export default async function LocaleLayout({
     notFound();
   }
 
+  const t = await getTranslations({
+    locale,
+    namespace: "Accessibility",
+  });
+
   return (
     <html
       lang={locale}
@@ -108,9 +113,22 @@ export default async function LocaleLayout({
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider>
           <ThemeProvider>
+            <a
+              href="#main-content"
+              className="skip-link"
+            >
+              {t("skipToContent")}
+            </a>
+
             <Navbar />
 
-            {children}
+            <main
+              id="main-content"
+              tabIndex={-1}
+              className="flex flex-1 flex-col"
+            >
+              {children}
+            </main>
 
             <Footer />
           </ThemeProvider>

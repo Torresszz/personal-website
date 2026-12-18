@@ -6,8 +6,8 @@ export const generateMetadata =
 
 export default function ExperiencePage() {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
       <ExperienceSection fullPage />
-    </main>
+    </div>
   );
 }

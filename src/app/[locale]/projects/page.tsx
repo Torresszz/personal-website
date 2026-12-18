@@ -14,7 +14,7 @@ export default function ProjectsPage() {
   const t = useTranslations("Projects");
 
   return (
-    <main className="flex-1 bg-background py-16 sm:py-20">
+    <div className="flex-1 bg-background py-16 sm:py-20">
 
       <Container size="wide">
 
@@ -29,6 +29,6 @@ export default function ProjectsPage() {
 
       </Container>
 
-    </main>
+    </div>
   );
 }

@@ -132,8 +132,47 @@ button:disabled {
    Accessibility
    ========================================= */
 
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 9999;
+
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:not(:focus) {
+  transform: translateY(calc(-100% - 2rem));
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: none;
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+}
+
+#main-content {
+  scroll-margin-top: 5rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* Temporary accessibility debug */
+.skip-link {
+  transform: none !important;
+  top: 1rem !important;
+  left: 1rem !important;
 }

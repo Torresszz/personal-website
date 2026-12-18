@@ -10,7 +10,7 @@ export const generateMetadata =
 
 export default function AboutPage() {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
 
       <AboutIntro />
 
@@ -22,6 +22,6 @@ export default function AboutPage() {
 
       <ProfessionalInterests />
 
-    </main>
+    </div>
   );
 }

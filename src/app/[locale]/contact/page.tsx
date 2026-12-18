@@ -6,10 +6,10 @@ export const generateMetadata =
   
 export default function ContactPage() {
   return (
-    <main className="flex-1">
+    <div className="flex-1">
 
       <ContactSection fullPage />
 
-    </main>
+    </div>
   );
 }

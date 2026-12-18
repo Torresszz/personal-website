@@ -73,7 +73,7 @@ async function BlogPostContent({
     });
 
     return (
-        <main className="flex-1 bg-background py-16 sm:py-20">
+        <div className="flex-1 bg-background py-16 sm:py-20">
 
             <Container size="narrow">
 
@@ -173,13 +173,13 @@ async function BlogPostContent({
 
             </Container>
 
-        </main>
+        </div>
     );
 }
 
 function BlogPostFallback() {
     return (
-        <main
+        <div
             className="flex-1 bg-background py-16 sm:py-20"
             aria-busy="true"
         >
@@ -212,7 +212,7 @@ function BlogPostFallback() {
                 </div>
 
             </Container>
-        </main>
+        </div>
     );
 }
 
