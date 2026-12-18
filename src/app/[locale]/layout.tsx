@@ -15,6 +15,9 @@ import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider } from "@/providers/theme-provider";
 
+import { Navbar } from "@/components/layout/navbar";
+import { Footer } from "@/components/layout/footer";
+
 import "../globals.css";
 
 const geistSans = Geist({
@@ -80,7 +83,11 @@ export default async function LocaleLayout({
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider>
           <ThemeProvider>
+            <Navbar />
+
             {children}
+
+            <Footer />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

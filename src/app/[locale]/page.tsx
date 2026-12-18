@@ -5,12 +5,9 @@ import { siteConfig } from "@/config/site";
 
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { LanguageSwitcher } from "@/components/shared/language-switcher";
-import { ThemeSwitcher } from "@/components/shared/theme-switcher";
 
 import { Badge } from "@/components/ui/badge";
 import { buttonStyles } from "@/components/ui/button";
-import { Separator } from "@/components/ui/separator";
 
 export default function Home() {
   const t = useTranslations("Home");
@@ -62,14 +59,6 @@ export default function Home() {
               Email
             </a>
           </div>
-
-          <Separator className="max-w-xs" />
-
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <LanguageSwitcher />
-            <ThemeSwitcher />
-          </div>
-
         </div>
       </Container>
     </main>
