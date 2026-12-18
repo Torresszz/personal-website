@@ -1,4 +1,5 @@
-import { GitFork } from "lucide-react";
+import { siGithub } from "simple-icons";
+import { BrandIcon } from "@/components/shared/brand-icons";
 
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
@@ -19,7 +20,7 @@ export function Navbar() {
       className={cn(
         "sticky top-0 z-50",
         "border-b border-border",
-        "bg-background/90 backdrop-blur-md",
+        "bg-surface/90 backdrop-blur-md",
       )}
     >
       <Container size="wide">
@@ -47,7 +48,7 @@ export function Navbar() {
                 size: "icon",
               })}
             >
-              <GitFork aria-hidden="true" />
+              <BrandIcon icon={siGithub} />
             </a>
 
             <MobileNavigation />

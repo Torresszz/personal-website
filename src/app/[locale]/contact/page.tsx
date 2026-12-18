@@ -1,5 +1,11 @@
-import { PagePlaceholder } from "@/components/shared/page-placeholder";
+import { ContactSection } from "@/components/sections/contact-section";
 
 export default function ContactPage() {
-  return <PagePlaceholder titleKey="contact" />;
+  return (
+    <main className="flex-1">
+
+      <ContactSection fullPage />
+
+    </main>
+  );
 }

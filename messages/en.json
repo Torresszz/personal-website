@@ -39,12 +39,95 @@
   "Home": {
     "degree": "Computer Systems Engineering Graduate",
     "headline": "Full Stack Developer",
-    "description": "Building scalable, maintainable and meaningful software solutions.",
+    "description": "I build web and mobile applications, design APIs and databases, and contribute to personal and institutional software projects.",
+    "educationLabel": "Education",
+    "focusLabel": "Professional focus",
+    "locationLabel": "Based in",
     "interests": "Software Architecture · DevOps · Cloud Management",
     "exploreProjects": "Explore my work"
   },
   "Footer": {
     "rights": "All rights reserved.",
     "builtWith": "Built with Next.js and TypeScript."
+  },
+  "AboutSummary": {
+    "title": "About Me",
+    "paragraphOne": "My experience includes academic and institutional software development projects in mobility, healthcare, education and public administration. I have participated in the design, implementation and deployment of digital solutions that address real-world needs.",
+    "paragraphTwo": "I focus on maintainable software, technical problem-solving and collaborative development, while continuously expanding my knowledge of software architecture, DevOps and cloud infrastructure.",
+    "action": "More about me"
+  },
+  "Competencies": {
+    "title": "Core Competencies",
+    "description": "Technical skills and professional areas developed through practical software projects.",
+    "fullStack": {
+      "title": "Full Stack Development",
+      "description": "Development of web applications, backend services and REST APIs."
+    },
+    "architecture": {
+      "title": "Software Architecture",
+      "description": "Design of modular, scalable and maintainable software systems."
+    },
+    "databases": {
+      "title": "Database Management",
+      "description": "Database modeling, integration and management using SQL and NoSQL technologies."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Version control, deployment workflows and continuous learning in automation."
+    },
+    "cloud": {
+      "title": "Cloud Management",
+      "description": "Application deployment, cloud service integration and infrastructure management."
+    },
+    "mobile": {
+      "title": "Mobile Development",
+      "description": "Development of mobile applications with Flutter and progressive web technologies."
+    },
+    "security": {
+      "title": "Application Security",
+      "description": "Implementation of authentication, authorization and secure access mechanisms."
+    },
+    "ai": {
+      "title": "AI Integration",
+      "description": "Integration of artificial intelligence into software applications."
+    }
+  },
+  "TechnicalStack": {
+    "title": "Technical Stack",
+    "description": "Technologies and tools I have used throughout my software development projects.",
+    "frontend": "Frontend",
+    "backend": "Backend & AI Integration",
+    "databases": "Databases & ORM",
+    "mobile": "Mobile Development",
+    "devops": "DevOps & Collaboration Tools",
+    "cloud": "Cloud & Deployment"
+  },
+  "Projects": {
+    "featuredTitle": "Featured Projects",
+    "featuredDescription": "A selection of personal and institutional projects that demonstrate my technical experience.",
+    "title": "Project Portfolio",
+    "description": "Explore my software development projects, technical contributions and professional experience.",
+    "personal": "Personal",
+    "institutional": "Institutional",
+    "participation": "Participation",
+    "viewPortfolio": "View on GitHub",
+    "viewProjectLabel": "View {project} on GitHub",
+    "viewAll": "View all projects"
+  },
+  "Experience": {
+    "title": "Professional & Institutional Experience",
+    "description": "Participation in institutional software projects and collaborative digital transformation initiatives.",
+    "viewAll": "View professional experience",
+    "relatedProjects": "Related projects"
+  },
+  "Contact": {
+    "title": "Let's connect.",
+    "pageTitle": "Contact",
+    "description": "I'm interested in professional opportunities, software development projects and technical collaborations.",
+    "email": "Contact me",
+    "location": "Location",
+    "emailLabel": "Email address",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
   }
 }

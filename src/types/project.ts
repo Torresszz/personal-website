@@ -58,3 +58,16 @@ export type Project = {
     portfolio: string;
   };
 };
+
+export type ProjectCatalogItem = Pick<
+  Project,
+  | "id"
+  | "slug"
+  | "name"
+  | "description"
+  | "category"
+  | "role"
+  | "technologies"
+  | "featured"
+  | "links"
+>;

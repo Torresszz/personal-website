@@ -1,5 +1,9 @@
-import { PagePlaceholder } from "@/components/shared/page-placeholder";
+import { ExperienceSection } from "@/components/sections/experience-section";
 
 export default function ExperiencePage() {
-  return <PagePlaceholder titleKey="experience" />;
+  return (
+    <main className="flex-1">
+      <ExperienceSection fullPage />
+    </main>
+  );
 }

@@ -50,7 +50,7 @@ export function MobileNavigation() {
           "absolute inset-x-0 top-full",
           "max-h-[calc(100dvh-4rem)] overflow-y-auto",
           "border-b border-border",
-          "bg-background shadow-lg",
+          "bg-surface shadow-lg",
         )}
       >
         <div className="mx-auto flex max-w-7xl flex-col gap-4 p-4">

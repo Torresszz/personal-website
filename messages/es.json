@@ -39,12 +39,95 @@
   "Home": {
     "degree": "Egresado de Ingeniería en Sistemas Computacionales",
     "headline": "Desarrollador Full Stack",
-    "description": "Desarrollando soluciones de software escalables, mantenibles y con propósito.",
+    "description": "Desarrollo aplicaciones web y móviles, diseño APIs y bases de datos, y participo en proyectos de software personales e institucionales.",
+    "educationLabel": "Formación académica",
+    "focusLabel": "Enfoque profesional",
+    "locationLabel": "Ubicación",
     "interests": "Arquitectura de Software · DevOps · Gestión de Infraestructura en la Nube",
     "exploreProjects": "Explorar mis proyectos"
   },
   "Footer": {
     "rights": "Todos los derechos reservados.",
     "builtWith": "Desarrollado con Next.js y TypeScript."
+  },
+  "AboutSummary": {
+    "title": "Sobre mí",
+    "paragraphOne": "Mi experiencia incluye proyectos de desarrollo de software académicos e institucionales en los sectores de movilidad, salud, educación y administración pública. He participado en el diseño, implementación y despliegue de soluciones digitales orientadas a necesidades reales.",
+    "paragraphTwo": "Mi enfoque se centra en el desarrollo de software mantenible, la resolución de problemas técnicos y el trabajo colaborativo, mientras amplío continuamente mis conocimientos en arquitectura de software, DevOps e infraestructura en la nube.",
+    "action": "Más sobre mí"
+  },
+  "Competencies": {
+    "title": "Competencias principales",
+    "description": "Competencias técnicas y áreas profesionales desarrolladas mediante proyectos de software.",
+    "fullStack": {
+      "title": "Desarrollo Full Stack",
+      "description": "Desarrollo de aplicaciones web, servicios backend y APIs REST."
+    },
+    "architecture": {
+      "title": "Arquitectura de software",
+      "description": "Diseño de sistemas de software modulares, escalables y mantenibles."
+    },
+    "databases": {
+      "title": "Gestión de bases de datos",
+      "description": "Modelado, integración y gestión de bases de datos mediante tecnologías SQL y NoSQL."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Control de versiones, procesos de despliegue y aprendizaje continuo en automatización."
+    },
+    "cloud": {
+      "title": "Cloud Management",
+      "description": "Despliegue de aplicaciones, integración de servicios en la nube y gestión de infraestructura."
+    },
+    "mobile": {
+      "title": "Desarrollo móvil",
+      "description": "Desarrollo de aplicaciones móviles con Flutter y tecnologías web progresivas."
+    },
+    "security": {
+      "title": "Seguridad de aplicaciones",
+      "description": "Implementación de autenticación, autorización y mecanismos de acceso seguro."
+    },
+    "ai": {
+      "title": "Integración de IA",
+      "description": "Integración de inteligencia artificial en aplicaciones de software."
+    }
+  },
+  "TechnicalStack": {
+    "title": "Stack tecnológico",
+    "description": "Tecnologías y herramientas que he utilizado en mis proyectos de desarrollo de software.",
+    "frontend": "Frontend",
+    "backend": "Backend e integración de IA",
+    "databases": "Bases de datos y ORM",
+    "mobile": "Desarrollo móvil",
+    "devops": "DevOps y herramientas de colaboración",
+    "cloud": "Nube y despliegue"
+  },
+  "Projects": {
+    "featuredTitle": "Proyectos destacados",
+    "featuredDescription": "Una selección de proyectos personales e institucionales que demuestran mi experiencia técnica.",
+    "title": "Portafolio de proyectos",
+    "description": "Explora mis proyectos de desarrollo de software, contribuciones técnicas y experiencia profesional.",
+    "personal": "Personal",
+    "institutional": "Institucional",
+    "participation": "Participación",
+    "viewPortfolio": "Ver en GitHub",
+    "viewProjectLabel": "Ver {project} en GitHub",
+    "viewAll": "Ver todos los proyectos"
+  },
+  "Experience": {
+    "title": "Experiencia profesional e institucional",
+    "description": "Participación en proyectos de software institucionales e iniciativas colaborativas de transformación digital.",
+    "viewAll": "Ver experiencia profesional",
+    "relatedProjects": "Proyectos relacionados"
+  },
+  "Contact": {
+    "title": "Pongámonos en contacto.",
+    "pageTitle": "Contacto",
+    "description": "Estoy interesado en oportunidades profesionales, proyectos de desarrollo de software y colaboraciones tecnológicas.",
+    "email": "Contáctame",
+    "location": "Ubicación",
+    "emailLabel": "Correo electrónico",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
   }
 }

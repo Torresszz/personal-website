@@ -1,4 +1,6 @@
-import { GitFork, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { siGithub } from "simple-icons";
+import { BrandIcon } from "@/components/shared/brand-icons";
 import { getTranslations } from "next-intl/server";
 
 import { siteConfig } from "@/config/site";
@@ -56,7 +58,7 @@ export async function Footer() {
                 size: "icon",
               })}
             >
-              <GitFork />
+              <BrandIcon icon={siGithub} />
             </a>
 
             <a
@@ -83,7 +85,7 @@ export async function Footer() {
           </p>
 
           <p>
-            {t("builtWith")} Next.js & TypeScript.
+            {t("builtWith")}
           </p>
 
         </div>
