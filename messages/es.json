@@ -112,7 +112,17 @@
     "participation": "Participación",
     "viewPortfolio": "Ver en GitHub",
     "viewProjectLabel": "Ver {project} en GitHub",
-    "viewAll": "Ver todos los proyectos"
+    "viewAll": "Ver todos los proyectos",
+    "searchLabel": "Buscar proyectos",
+    "searchPlaceholder": "Buscar por nombre, descripción o tecnología...",
+    "categoryFilter": "Categoría",
+    "technologyFilter": "Tecnología",
+    "allCategories": "Todas las categorías",
+    "allTechnologies": "Todas las tecnologías",
+    "clearFilters": "Limpiar filtros",
+    "results": "{count, plural, one {# proyecto encontrado} other {# proyectos encontrados}}",
+    "noResultsTitle": "No se encontraron proyectos",
+    "noResultsDescription": "Prueba cambiando tu búsqueda o ajustando los filtros seleccionados."
   },
   "Experience": {
     "title": "Experiencia profesional e institucional",

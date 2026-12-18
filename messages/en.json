@@ -112,7 +112,17 @@
     "participation": "Participation",
     "viewPortfolio": "View on GitHub",
     "viewProjectLabel": "View {project} on GitHub",
-    "viewAll": "View all projects"
+    "viewAll": "View all projects",
+    "searchLabel": "Search projects",
+    "searchPlaceholder": "Search by name, description or technology...",
+    "categoryFilter": "Category",
+    "technologyFilter": "Technology",
+    "allCategories": "All categories",
+    "allTechnologies": "All technologies",
+    "clearFilters": "Clear filters",
+    "results": "{count, plural, one {# project found} other {# projects found}}",
+    "noResultsTitle": "No projects found",
+    "noResultsDescription": "Try changing your search or adjusting the selected filters."
   },
   "Experience": {
     "title": "Professional & Institutional Experience",
