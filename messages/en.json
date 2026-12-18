@@ -129,5 +129,39 @@
     "emailLabel": "Email address",
     "github": "GitHub",
     "linkedin": "LinkedIn"
+  },
+  "AboutPage": {
+    "title": "About Me",
+    "introOne": "I am a Computer Systems Engineering graduate focused on full-stack software development, with experience designing and implementing web applications, mobile applications, backend services and database-driven systems.",
+    "introTwo": "My background combines academic training, independent software development and collaborative institutional projects. I am interested in building functional, maintainable solutions that respond to real-world needs.",
+    "educationTitle": "Academic Background",
+    "educationDescription": "My engineering education provided a foundation in software development, database management, computer systems and technical problem-solving. Throughout my academic training, I applied these foundations through practical software projects.",
+    "experienceTitle": "Development Experience",
+    "personalTitle": "Personal & Academic Projects",
+    "personalDescription": "I have developed software solutions in mobility, healthcare and artificial intelligence, taking responsibility for application architecture, frontend and backend development, database integration and deployment processes.",
+    "institutionalTitle": "Institutional Projects",
+    "institutionalDescription": "I have participated in collaborative software development initiatives for public institutions, contributing to administrative systems, medical incident management, real-time geolocation and municipal website modernization.",
+    "approachTitle": "My Development Approach",
+    "approachDescription": "The principles that guide my software development process.",
+    "architecture": {
+      "title": "Software Architecture",
+      "description": "Organizing applications into modular components with clearly defined responsibilities."
+    },
+    "security": {
+      "title": "Application Security",
+      "description": "Considering authentication, access control, credential protection and validation throughout development."
+    },
+    "collaboration": {
+      "title": "Collaborative Development",
+      "description": "Working with other contributors through version control, clear documentation and defined responsibilities."
+    },
+    "maintainability": {
+      "title": "Maintainability",
+      "description": "Prioritizing understandable code, reusable components, testing and continuous improvement."
+    },
+    "interestsTitle": "Professional Interests",
+    "interestsDescription": "I am continuously expanding my knowledge in software architecture, infrastructure and modern development practices, with the goal of contributing to reliable and maintainable software systems.",
+    "viewProjects": "Explore my projects",
+    "viewExperience": "View my experience"
   }
 }
