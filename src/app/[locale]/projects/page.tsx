@@ -5,6 +5,10 @@ import { projects } from "@/data/projects";
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { ProjectCatalog } from "@/components/projects/project-catalog";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const generateMetadata =
+  createPageMetadata("projects");
 
 export default function ProjectsPage() {
   const t = useTranslations("Projects");

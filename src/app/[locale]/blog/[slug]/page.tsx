@@ -47,7 +47,7 @@ export async function generateMetadata({
     }
 
     return {
-        title: `${post.title[locale]} | ${siteConfig.name}`,
+        title: post.title[locale],
         description: post.description[locale],
     };
 }
@@ -178,50 +178,50 @@ async function BlogPostContent({
 }
 
 function BlogPostFallback() {
-  return (
-    <main
-      className="flex-1 bg-background py-16 sm:py-20"
-      aria-busy="true"
-    >
-      <Container size="narrow">
-
-        <div
-          className="flex animate-pulse flex-col gap-6 motion-reduce:animate-none"
-          aria-hidden="true"
+    return (
+        <main
+            className="flex-1 bg-background py-16 sm:py-20"
+            aria-busy="true"
         >
+            <Container size="narrow">
 
-          <div className="h-4 w-24 rounded-md bg-muted" />
+                <div
+                    className="flex animate-pulse flex-col gap-6 motion-reduce:animate-none"
+                    aria-hidden="true"
+                >
 
-          <div className="h-10 w-3/4 rounded-md bg-muted" />
+                    <div className="h-4 w-24 rounded-md bg-muted" />
 
-          <div className="h-5 w-full rounded-md bg-muted" />
+                    <div className="h-10 w-3/4 rounded-md bg-muted" />
 
-          <div className="h-5 w-2/3 rounded-md bg-muted" />
+                    <div className="h-5 w-full rounded-md bg-muted" />
 
-          <Separator />
+                    <div className="h-5 w-2/3 rounded-md bg-muted" />
 
-          <div className="h-6 w-1/3 rounded-md bg-muted" />
+                    <Separator />
 
-          {Array.from({ length: 5 }).map((_, index) => (
-            <div
-              key={index}
-              className="h-4 w-full rounded-md bg-muted"
-            />
-          ))}
+                    <div className="h-6 w-1/3 rounded-md bg-muted" />
 
-        </div>
+                    {Array.from({ length: 5 }).map((_, index) => (
+                        <div
+                            key={index}
+                            className="h-4 w-full rounded-md bg-muted"
+                        />
+                    ))}
 
-      </Container>
-    </main>
-  );
+                </div>
+
+            </Container>
+        </main>
+    );
 }
 
 export default function BlogPostPage({
-  params,
+    params,
 }: BlogPostPageProps) {
-  return (
-    <Suspense fallback={<BlogPostFallback />}>
-      <BlogPostContent params={params} />
-    </Suspense>
-  );
+    return (
+        <Suspense fallback={<BlogPostFallback />}>
+            <BlogPostContent params={params} />
+        </Suspense>
+    );
 }

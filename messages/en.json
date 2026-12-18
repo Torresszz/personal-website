@@ -192,5 +192,31 @@
     "readArticleLabel": "Read article: {title}",
     "backToBlog": "Back to blog",
     "noArticles": "No articles have been published yet."
+  },
+  "SEO": {
+    "about": {
+      "title": "About Me",
+      "description": "Learn about Ramón Torres Barajas, Computer Systems Engineering graduate and Full Stack Developer, including his academic background and professional approach."
+    },
+    "experience": {
+      "title": "Professional Experience",
+      "description": "Explore my institutional software development experience, including projects for Tecnológico Nacional de México and Comala Municipal Government."
+    },
+    "projects": {
+      "title": "Software Projects",
+      "description": "Explore my portfolio of web applications, mobile applications, artificial intelligence integrations and institutional software development projects."
+    },
+    "certifications": {
+      "title": "Certifications & Recognitions",
+      "description": "Explore academic recognitions, institutional achievements and professional credentials supporting my software development experience."
+    },
+    "blog": {
+      "title": "Technical Blog",
+      "description": "Technical articles about software development, software architecture, web applications, DevOps and technology."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact Ramón Torres Barajas for professional opportunities, software development projects and technical collaborations."
+    }
   }
 }

@@ -5,6 +5,10 @@ import { credentials } from "@/data/credentials";
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { CredentialCard } from "@/components/credentials/credential-card";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const generateMetadata =
+  createPageMetadata("certifications");
 
 export default function CertificationsPage() {
   const t = useTranslations("Credentials");

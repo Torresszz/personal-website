@@ -1,6 +1,9 @@
 
 import type { Metadata } from "next";
+
 import type { ReactNode } from "react";
+
+import { siteConfig } from "@/config/site";
 
 import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
@@ -59,8 +62,30 @@ export async function generateMetadata({
   });
 
   return {
-    title: t("title"),
+    title: {
+      default: t("title"),
+      template: `%s | ${siteConfig.name}`,
+    },
+
     description: t("description"),
+
+    applicationName: siteConfig.name,
+
+    authors: [
+      {
+        name: siteConfig.name,
+      },
+    ],
+
+    creator: siteConfig.name,
+
+    icons: {
+      icon: {
+        url: "/favicon.svg",
+        type: "image/svg+xml",
+        sizes: "any",
+      },
+    },
   };
 }
 

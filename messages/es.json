@@ -192,5 +192,31 @@
     "readArticleLabel": "Leer artículo: {title}",
     "backToBlog": "Volver al blog",
     "noArticles": "Todavía no se han publicado artículos."
+  },
+  "SEO": {
+    "about": {
+      "title": "Sobre mí",
+      "description": "Conoce a Ramón Torres Barajas, egresado de Ingeniería en Sistemas Computacionales y desarrollador Full Stack, su formación académica y enfoque profesional."
+    },
+    "experience": {
+      "title": "Experiencia profesional",
+      "description": "Explora mi experiencia en desarrollo de software institucional, incluyendo proyectos para el Tecnológico Nacional de México y el Ayuntamiento de Comala."
+    },
+    "projects": {
+      "title": "Proyectos de software",
+      "description": "Explora mi portafolio de aplicaciones web, aplicaciones móviles, integración de inteligencia artificial y proyectos de software institucionales."
+    },
+    "certifications": {
+      "title": "Certificaciones y reconocimientos",
+      "description": "Consulta los reconocimientos académicos, logros institucionales y credenciales profesionales que respaldan mi experiencia en desarrollo de software."
+    },
+    "blog": {
+      "title": "Blog técnico",
+      "description": "Artículos técnicos sobre desarrollo de software, arquitectura, aplicaciones web, DevOps y tecnología."
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Contacta a Ramón Torres Barajas para oportunidades profesionales, proyectos de desarrollo de software y colaboraciones tecnológicas."
+    }
   }
 }

@@ -5,7 +5,11 @@ import { posts } from "@/data/posts";
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { BlogCard } from "@/components/blog/blog-card";
+import { createPageMetadata } from "@/lib/metadata";
 
+export const generateMetadata =
+  createPageMetadata("blog");
+  
 export default function BlogPage() {
   const t = useTranslations("Blog");
 
