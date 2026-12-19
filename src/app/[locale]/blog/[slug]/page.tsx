@@ -18,7 +18,10 @@ import { Container } from "@/components/shared/container";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 
-import { createLocalizedAlternates } from "@/lib/metadata";
+import {
+    createLocalizedAlternates,
+    createSocialMetadata,
+} from "@/lib/metadata";
 
 interface BlogPostPageProps {
     params: Promise<{
@@ -57,6 +60,14 @@ export async function generateMetadata({
             locale,
             `/blog/${post.slug}`,
         ),
+
+        ...createSocialMetadata({
+            locale,
+            pathname: `/blog/${post.slug}`,
+            title: post.title[locale],
+            description: post.description[locale],
+            publishedTime: post.publishedAt,
+        }),
     };
 }
 

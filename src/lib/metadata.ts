@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
+import { siteConfig } from "@/config/site";
 
 import {
   routing,
@@ -44,6 +45,66 @@ export function createLocalizedAlternates(
   };
 }
 
+export function createSocialMetadata({
+  locale,
+  pathname,
+  title,
+  description,
+  publishedTime,
+}: {
+  locale: Locale;
+  pathname: string;
+  title: string;
+  description: string;
+  publishedTime?: string;
+}): Pick<Metadata, "openGraph" | "twitter"> {
+  const url = `/${locale}${pathname}`;
+
+  const socialLocale =
+    locale === "es" ? "es_MX" : "en_US";
+
+  const alternateLocale =
+    locale === "es" ? "en_US" : "es_MX";
+
+  const image = {
+    url: "/og-image.png",
+    alt:
+      locale === "es"
+        ? "Portafolio profesional de Ramón Torres Barajas"
+        : "Ramón Torres Barajas professional portfolio",
+  };
+
+  const sharedOpenGraph = {
+    title,
+    description,
+    url,
+    siteName: siteConfig.name,
+    locale: socialLocale,
+    alternateLocale: [alternateLocale],
+    images: [image],
+  };
+
+  return {
+    openGraph: publishedTime
+      ? {
+        ...sharedOpenGraph,
+        type: "article",
+        publishedTime,
+      }
+      : {
+        ...sharedOpenGraph,
+        type: "website",
+      },
+
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
+    },
+  };
+}
+
 export function createPageMetadata(page: SeoPage) {
   return async function generateMetadata({
     params,
@@ -54,7 +115,8 @@ export function createPageMetadata(page: SeoPage) {
       notFound();
     }
 
-    const pathname = page === "home" ? "" : `/${page}`;
+    const pathname =
+      page === "home" ? "" : `/${page}`;
 
     const alternates = createLocalizedAlternates(
       locale,
@@ -62,8 +124,20 @@ export function createPageMetadata(page: SeoPage) {
     );
 
     if (page === "home") {
+      const t = await getTranslations({
+        locale,
+        namespace: "Metadata",
+      });
+
       return {
         alternates,
+
+        ...createSocialMetadata({
+          locale,
+          pathname,
+          title: t("title"),
+          description: t("description"),
+        }),
       };
     }
 
@@ -72,12 +146,20 @@ export function createPageMetadata(page: SeoPage) {
       namespace: "SEO",
     });
 
+    const title = t(`${page}.title`);
+    const description = t(`${page}.description`);
+
     return {
-      title: t(`${page}.title`),
-
-      description: t(`${page}.description`),
-
+      title,
+      description,
       alternates,
+
+      ...createSocialMetadata({
+        locale,
+        pathname,
+        title,
+        description,
+      }),
     };
   };
 }
