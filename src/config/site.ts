@@ -17,7 +17,7 @@ export const siteConfig = {
     github: "https://github.com/Torresszz",
     portfolio:
       "https://github.com/Torresszz/professional-portfolio",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/ramontorresbarajas",
     website: "https://ramontorres.up.railway.app",
   },
 

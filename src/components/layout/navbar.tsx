@@ -51,6 +51,25 @@ export function Navbar() {
               <BrandIcon icon={siGithub} />
             </a>
 
+            {siteConfig.links.linkedin && (
+              <a
+                href={siteConfig.links.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                className={cn(
+                  buttonStyles({
+                    variant: "ghost",
+                    size: "sm",
+                  }),
+                  "hidden sm:inline-flex",
+                )}
+              >
+                LinkedIn
+              </a>
+            )}
+
             <MobileNavigation />
 
           </div>

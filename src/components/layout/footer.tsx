@@ -61,6 +61,22 @@ export async function Footer() {
               <BrandIcon icon={siGithub} />
             </a>
 
+            {siteConfig.links.linkedin && (
+              <a
+                href={siteConfig.links.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                className={buttonStyles({
+                  variant: "ghost",
+                  size: "sm",
+                })}
+              >
+                LinkedIn
+              </a>
+            )}
+
             <a
               href={`mailto:${siteConfig.email}`}
               aria-label="Email"
