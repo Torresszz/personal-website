@@ -6,27 +6,46 @@ import { FeaturedProjectsSection } from "@/components/sections/featured-projects
 import { ExperienceSection } from "@/components/sections/experience-section";
 import { ContactSection } from "@/components/sections/contact-section";
 import { createPageMetadata } from "@/lib/metadata";
+import { useLocale, hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+
+import { routing } from "@/i18n/routing";
+import { JsonLd } from "@/components/shared/json-ld";
+
+import {
+  createHomeStructuredData,
+} from "@/lib/structured-data";
 
 export const generateMetadata = createPageMetadata("home");
 
 export default function Home() {
+  const locale = useLocale();
+
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+
   return (
-    <div className="flex-1">
+    <>
+      <JsonLd
+        data={createHomeStructuredData(locale)}
+      />
 
-      <HeroSection />
+      <div className="flex-1">
+        <HeroSection />
 
-      <AboutSection />
+        <AboutSection />
 
-      <CompetenciesSection />
+        <CompetenciesSection />
 
-      <TechnicalStackSection />
+        <TechnicalStackSection />
 
-      <FeaturedProjectsSection />
+        <FeaturedProjectsSection />
 
-      <ExperienceSection />
+        <ExperienceSection />
 
-      <ContactSection />
-
-    </div>
+        <ContactSection />
+      </div>
+    </>
   );
 }
