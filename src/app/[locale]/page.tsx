@@ -5,6 +5,9 @@ import { TechnicalStackSection } from "@/components/sections/technical-stack-sec
 import { FeaturedProjectsSection } from "@/components/sections/featured-projects-section";
 import { ExperienceSection } from "@/components/sections/experience-section";
 import { ContactSection } from "@/components/sections/contact-section";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const generateMetadata = createPageMetadata("home");
 
 export default function Home() {
   return (

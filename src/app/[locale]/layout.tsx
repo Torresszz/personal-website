@@ -62,6 +62,8 @@ export async function generateMetadata({
   });
 
   return {
+    metadataBase: new URL(siteConfig.links.website),
+
     title: {
       default: t("title"),
       template: `%s | ${siteConfig.name}`,
