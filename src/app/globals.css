@@ -150,12 +150,11 @@ button:disabled {
 }
 
 .skip-link:not(:focus) {
-  transform: translateY(calc(-100% - 2rem));
+  clip-path: inset(50%);
 }
 
-.skip-link:focus,
-.skip-link:focus-visible {
-  transform: none;
+.skip-link:focus {
+  clip-path: none;
   outline: 2px solid var(--ring);
   outline-offset: 4px;
 }
@@ -168,11 +167,4 @@ button:disabled {
   html {
     scroll-behavior: auto;
   }
-}
-
-/* Temporary accessibility debug */
-.skip-link {
-  transform: none !important;
-  top: 1rem !important;
-  left: 1rem !important;
 }
